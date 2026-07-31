@@ -17,6 +17,8 @@ import glob
 from urllib.request import urlretrieve
 
 
+import utils.transport
+import utils.session
 class DeployException(Exception):
     pass
 
